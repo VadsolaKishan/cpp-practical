@@ -9,7 +9,7 @@ operations on complex numbers. Participants are expected to overload the specifi
 use them to add and subtract complex numbers, as well as to facilitate user-friendly input and output. 
 Additionally, the solution encourages experimenting with managing collections of complex numbers 
 to perform batch operations. */
-    
+
 #include<iostream>
 using namespace std;
 
