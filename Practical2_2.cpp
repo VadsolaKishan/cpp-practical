@@ -10,7 +10,8 @@ administrators track individual student performance efficiently.
 To simulate real-world usage, the team decided to create multiple student records. They planned to 
 populate the system with a mix of students initialized using both default and specific values. The 
 system's ability to accurately calculate averages and display detailed student information was to be 
-tested with this data. */
+tested with this data.
+*/
 
 #include<iostream>
 using namespace std;
