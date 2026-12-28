@@ -18,6 +18,7 @@ implementation to ensure reliability. */
 #include<iostream>
 using namespace std;
 
+
 class Inventory_Item
 {
     public:
